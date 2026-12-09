@@ -2,6 +2,8 @@
 
 * <https://home.robusta.dev/blog/stop-using-cpu-limits>
 * <https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/>
+* <https://kubernetes.io/docs/tasks/configure-pod-container/quality-service-pod/>
+* <https://kubernetes.io/docs/concepts/workloads/pods/pod-qos/>
 * <https://kubernetes.io/docs/tasks/administer-cluster/manage-resources/memory-default-namespace/>
 * <https://kubernetes.io/docs/tasks/administer-cluster/manage-resources/cpu-default-namespace/>
 * <https://kubernetes.io/docs/tasks/administer-cluster/manage-resources/memory-constraint-namespace/>
