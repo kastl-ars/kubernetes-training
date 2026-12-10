@@ -1,19 +1,20 @@
 # RBAC
 
+Preferrably you do NOT try this in a kubie session, as it will not persist your
+changes in the `~/.kube/config` file.
+
 ## Create the serviceAccount and prepare the KUBECONFIG
 
 ```bash
 kubectl config current-context
-# rename your current context to `dmz`
 kubectl create serviceaccount demo-user
 TOKEN=$(kubectl create token demo-user)
 kubectl config set-credentials demo-user --token=$TOKEN
 kubectl config set-context demo-user-context --cluster="api-dmz-kurs-ars-computer-de:6443" --user=demo-user --namespace=schulungXXwork # adjust to your namespace
 kubectl config current-context
 kubectl config use-context demo-user-context
-# check the kubeconfig file,
-# either with 'cat ~/.kube/config` or
-# with 'cat $KUBECONFIG' when using kubie
+# check the kubeconfig file
+cat ~/.kube/config # use 'cat $KUBECONFIG' in a kubie session)
 kubectl get pods
 ```
 
