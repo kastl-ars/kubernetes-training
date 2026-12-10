@@ -11,6 +11,9 @@ kubectl config set-credentials demo-user --token=$TOKEN
 kubectl config set-context demo-user-context --cluster="api-dmz-kurs-ars-computer-de:6443" --user=demo-user --namespace=schulungXXwork # adjust to your namespace
 kubectl config current-context
 kubectl config use-context demo-user-context
+# check the kubeconfig file,
+# either with 'cat ~/.kube/config` or
+# with 'cat $KUBECONFIG' when using kubie
 kubectl get pods
 ```
 
@@ -18,6 +21,8 @@ At this point the serviceAccount is used to talk to the cluster, but is
 forbidden from listing pods.
 
 ## Create a role and rolebinding for the serviceAccount
+
+Please adapt the namespace name in the `rolebinding-demo.yml` file.
 
 ```bash
 kubectl config use-context dmz
